@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Contact — Wanderlogue</title>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.svg" alt="Wanderlogue">
+      <span>Wanderlogue</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="post.html">Blog</a>
+      <a href="contact.html" class="active">Contact</a>
+      <button class="theme-toggle" data-action="toggle-theme" aria-label="Toggle theme">◎</button>
+    </nav>
+    <button class="menu-toggle" data-action="toggle-menu" aria-label="Toggle menu">Menu</button>
+  </div>
+</header>
+
+<main class="container" style="padding:40px 0;max-width:720px">
+  <h1>Contact</h1>
+  <p class="lead">Have a question, collaboration idea, or story to share? Send a message — I read everything.</p>
+
+  <!-- Replace the action URL with your Formspree endpoint: https://formspree.io/f/your-id -->
+  <form action="https://formspree.io/f/your-form-id" method="POST" class="card" style="margin-top:18px;display:block">
+    <label for="name" class="muted">Name</label>
+    <input id="name" name="name" class="input" required>
+
+    <label for="email" class="muted" style="margin-top:12px">Email</label>
+    <input id="email" name="email" class="input" type="email" required>
+
+    <label for="message" class="muted" style="margin-top:12px">Message</label>
+    <textarea id="message" name="message" class="input" rows="6" required></textarea>
+
+    <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+      <button type="submit" class="btn">Send Message</button>
+      <button type="reset" class="btn" style="border-color:var(--border)">Reset</button>
+    </div>
+    <input type="hidden" name="_subject" value="New contact message from Wanderlogue">
+    <input type="hidden" name="_language" value="en">
+  </form>
+
+  <p class="muted" style="margin-top:12px">Note: to make the form actually send, replace <code>https://formspree.io/f/your-form-id</code> with your Formspree form endpoint (free to create at formspree.io).</p>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="grid cols-2">
+      <div class="muted">© 2025 Wanderlogue. All rights reserved.</div>
+      <div style="text-align:right"><a class="muted" href="about.html">About</a> · <a class="muted" href="index.html">Home</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
